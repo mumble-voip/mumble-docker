@@ -67,6 +67,15 @@ For possible values of `<tag>` see below.
 The additional port `6502` could for instance be used to expose the [ICE interface](https://wiki.mumble.info/wiki/Murmur.ini#ice). You'll obviously
 have to adapt the used port for whatever you configured in the server's configuration file.
 
+**Using Kubernetes**:
+
+There is a third-party [Helm chart](https://github.com/max-pfeiffer/mumble-server-helm-chart) which deploys this image on Kubernetes.
+Note that it is not maintained by the Mumble project.
+```bash
+$ helm install mumble-server oci://ghcr.io/max-pfeiffer/charts/mumble-server
+```
+See the chart's documentation for the available configuration options.
+
 ### Tags
 
 For an up-to-date list of available tags, see [Dockerhub](https://hub.docker.com/r/mumblevoip/mumble-server/tags). Generally, you can either use
